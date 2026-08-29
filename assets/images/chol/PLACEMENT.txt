@@ -1,0 +1,13 @@
+חול = Abroad project photos (Projects page gallery)
+
+When the user pastes images and writes "חול" (or "HUL" / "abroad"),
+place them into these three slots on projects.html:
+
+1. assets/images/chol/01-large.jpg  → left large panel  (data-chol="1")
+2. assets/images/chol/02-top.jpg    → top right panel   (data-chol="2")
+3. assets/images/chol/03-bottom.jpg → bottom right panel (data-chol="3")
+
+Order: first pasted image → slot 1, second → slot 2, third → slot 3
+(unless the user specifies otherwise).
+
+Update captions/titles if the user names the countries or project types.

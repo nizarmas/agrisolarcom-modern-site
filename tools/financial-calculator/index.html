@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מחשבון תכנון | AgriSolarCom</title>
+  <meta name="description" content="מחשבון תכנון חממה סולארית — מודל אגריסולרקום">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="../../style.css?v=20260829calc">
+  <link rel="stylesheet" href="calculator.css?v=20260829he">
+</head>
+<body class="calc-page" data-page="calculator">
+  <header class="site-header is-light">
+    <div class="nav-wrap">
+      <a class="brand" href="../../index.html">
+        <img src="../../assets/images/clean/logo.jpg" alt="AgriSolarCom logo">
+        <span class="brand-name">AgriSolarCom</span>
+      </a>
+      <div class="calc-header-actions">
+        <a class="calc-tool-link" href="affidavit.html">תצהיר ייפוי כוח</a>
+        <a class="calc-back" href="../../index.html">חזרה לאתר</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="calc-main">
+    <section id="gate" class="calc-gate" hidden>
+      <div class="gate-card">
+        <p class="gate-kicker">AgriSolarCom</p>
+        <h1>מחשבון תכנון</h1>
+        <p class="gate-lede">כלי פנימי במודל אגריסולרקום. הזינו סיסמה כדי להמשיך למחשבון ולתצהיר.</p>
+        <form id="gate-form" class="gate-form" autocomplete="off">
+          <label for="gate-password">סיסמה</label>
+          <input id="gate-password" name="password" type="password" inputmode="numeric" maxlength="16" required autofocus>
+          <p id="gate-error" class="gate-error" role="alert" hidden>סיסמה שגויה</p>
+          <button class="btn btn-primary" type="submit">כניסה</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="app" class="calc-app" hidden>
+      <div id="view-planner" class="calc-view is-active">
+        <div class="planner-hero">
+          <div>
+            <p class="kicker">מודל אגריסולרקום</p>
+            <h1>מחשבון תכנון חממה סולארית</h1>
+            <p class="lede">נתוני פנל, נתוני חממה ותוצאות כמותיות — ומכאן לחישוב פיננסי או לתצהיר ייפוי כוח.</p>
+            <a class="btn btn-ghost calc-inventory-btn" href="../../assets/docs/inventory-report.pdf" target="_blank" rel="noopener" download>
+              הורדת דוח מלאי פריטים (PDF)
+            </a>
+          </div>
+          <span class="mode-badge">אגריסולר קום</span>
+        </div>
+
+        <form id="planner-form" class="planner-layout">
+          <div class="planner-col panel-col">
+            <h2>1) נתוני פנל סולרי</h2>
+            <div class="field-grid planner-fields">
+              <label>בחר פנל
+                <select name="panel_select" id="panel-select">
+                  <option value="manual">מילוי ידני / ללא בחירה</option>
+                  <option value="215W 1850×700">215W 1850×700</option>
+                  <option value="185W 1600×700">185W 1600×700</option>
+                </select>
+              </label>
+              <label>אורך פנל (מ')<input name="panel_length" type="number" step="any" min="0" value="1.85"></label>
+              <label>רוחב פנל (מ')<input name="panel_width" type="number" step="any" min="0" value="0.70"></label>
+              <label>שקיפות פנל (%)<input name="panel_transparency" type="number" step="any" min="0" max="100" value="40"></label>
+              <label>הספק פנל (W)<input name="panel_power" type="number" step="any" min="0" value="215"></label>
+              <label>זרם פנל Imp (A)<input name="panel_current" type="number" step="any" min="0" value="8.16"></label>
+              <label>זרם קצר Isc (A)<input name="panel_isc" type="number" step="any" min="0" value="8.70"></label>
+              <label>מתח פנל Vmp (V)<input name="panel_voltage" type="number" step="any" min="0" value="26.46"></label>
+              <label>מתח פנל Voc (V)<input name="panel_voc" type="number" step="any" min="0" value="30.63"></label>
+            </div>
+          </div>
+
+          <div class="planner-col greenhouse-col">
+            <h2>2) נתוני חממה</h2>
+            <div class="field-grid planner-fields">
+              <label>אורך שורה (מ')<input name="row_length" type="number" step="any" min="0" value="60"></label>
+              <label>רוחב קשת (מ')<input name="arch_width" type="number" step="any" min="0" value="9.6"></label>
+              <label>מרווח קשתות (מ')<input name="arch_spacing" type="number" step="any" min="0" value="2"></label>
+              <label>מס' שורות חממה<input name="greenhouse_rows" type="number" step="1" min="1" value="2"></label>
+              <label>מס' שורות פרופילים בקשת<input name="profile_rows_per_arch" type="number" step="1" min="1" value="4"></label>
+              <label>פנלים לכל פרופיל
+                <select name="panels_per_profile">
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                </select>
+              </label>
+              <label>אורך פרופיל (מ')
+                <select name="profile_length">
+                  <option value="6" selected>6</option>
+                  <option value="4">4</option>
+                  <option value="3.5">3.5</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="planner-actions">
+              <button type="submit" class="btn btn-action btn-qty">חישוב כמותי</button>
+              <button type="button" id="btn-to-financial" class="btn btn-action btn-fin">חישוב פיננסי</button>
+              <button type="button" id="btn-to-summary" class="btn btn-action btn-sum">הצגה מקוצרת</button>
+              <button type="button" id="btn-clear" class="btn btn-action btn-clear">ניקוי מסך</button>
+            </div>
+            <p id="planner-status" class="planner-status">מוכן לחישוב</p>
+            <p id="planner-error" class="gate-error" role="alert" hidden></p>
+            <p id="planner-warning" class="planner-warning" hidden></p>
+          </div>
+        </form>
+
+        <div class="results-block">
+          <h2>3) תוצאות</h2>
+          <div class="results-grid">
+            <div class="results-highlight">
+              <article class="result-card shade-geo"><span>אחוז הצללה גיאומטרי (%)</span><strong data-result="geometric_shade">—</strong></article>
+              <article class="result-card shade-opt"><span>אחוז הצללה אופטי (%)</span><strong data-result="optical_shade">—</strong></article>
+              <article class="result-card shade-eff"><span>אחוז הצללה אפקטיבי (%)</span><strong data-result="effective_shade">—</strong></article>
+              <article class="result-card"><span>כמות הפנלים בחממה</span><strong data-result="total_panels">—</strong></article>
+              <article class="result-card power"><span>הספק כולל (kW)</span><strong data-result="total_power_kw">—</strong></article>
+            </div>
+            <div class="results-normal">
+              <article class="result-card soft"><span>גודל שורת חממה (מ&quot;ר)</span><strong data-result="row_area">—</strong></article>
+              <article class="result-card soft"><span>גודל החממה הכולל (מ&quot;ר)</span><strong data-result="total_area">—</strong></article>
+              <article class="result-card soft"><span>כמות קשתות בכל שורת חממה</span><strong data-result="arch_count">—</strong></article>
+              <article class="result-card soft"><span>כמות הפרופילים בחממה</span><strong data-result="total_profiles">—</strong></article>
+              <article class="result-card soft"><span>שטח פנלים כולל (מ&quot;ר)</span><strong data-result="total_panel_area">—</strong></article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="view-financial" class="calc-view" hidden>
+        <div class="calc-hero financial-hero">
+          <button type="button" class="btn btn-ghost" id="btn-back-planner">← חזרה לתכנון</button>
+          <div>
+            <p class="kicker">כלי תכנון</p>
+            <h1>מודל פיננסי למערכת סולארית</h1>
+            <p class="lede">הנתונים הכמותיים הועברו אוטומטית מהמסך הראשי.</p>
+          </div>
+        </div>
+
+        <div class="calc-tabs" role="tablist" aria-label="תצוגות מחשבון">
+          <button type="button" class="calc-tab is-active" role="tab" aria-selected="true" data-tab="financial">חישוב פיננסי</button>
+          <button type="button" class="calc-tab" role="tab" aria-selected="false" data-tab="summary">הצגה מקוצרת</button>
+        </div>
+
+        <div id="panel-financial" class="calc-panel is-active" role="tabpanel">
+          <div class="kpi-row">
+            <article class="kpi">
+              <span>הספק מערכת</span>
+              <strong id="kpi-power">—</strong>
+            </article>
+            <article class="kpi">
+              <span>שטח כולל</span>
+              <strong id="kpi-area">—</strong>
+            </article>
+            <article class="kpi">
+              <span>כמות פאנלים</span>
+              <strong id="kpi-panels">—</strong>
+            </article>
+          </div>
+
+          <div class="calc-grid">
+            <form id="fin-form" class="calc-card inputs-card">
+              <h2>פרמטרים ניתנים לעריכה</h2>
+              <div class="field-grid">
+                <label>הספק מערכת (kW)<input name="system_kw" type="number" step="any" min="0" value="" required></label>
+                <label>שטח כולל (מ&quot;ר)<input name="total_area" type="number" step="any" min="0" value=""></label>
+                <label>כמות פאנלים<input name="total_panels" type="number" step="1" min="0" value=""></label>
+                <label>מחיר הקמה ל־kW (₪)<input name="cost_per_kw" type="number" step="any" min="0" value="4000"></label>
+                <label>תעריף מדרגה 1: 0–15 kW<input name="tariff_tier1" type="number" step="any" min="0" value="0.48"></label>
+                <label>תעריף מדרגה 2: 15–100 kW<input name="tariff_tier2" type="number" step="any" min="0" value="0.3731"></label>
+                <label>תעריף מדרגה 3: 100–300 kW<input name="tariff_tier3" type="number" step="any" min="0" value="0.3437"></label>
+                <label>תעריף מדרגה 4: 300–600 kW<input name="tariff_tier4" type="number" step="any" min="0" value="0.2844"></label>
+                <label>הוצאות תחזוקה מההכנסה (%)<input name="maintenance_pct" type="number" step="any" min="0" max="100" value="2"></label>
+              </div>
+              <p id="fin-error" class="gate-error" role="alert" hidden></p>
+              <div class="calc-actions">
+                <button class="btn btn-primary" type="submit">חשב פיננסי</button>
+              </div>
+            </form>
+
+            <div class="calc-card results-card">
+              <h2>תוצאות החישוב</h2>
+              <dl id="fin-results" class="result-list"></dl>
+            </div>
+          </div>
+
+          <div class="calc-card tiers-card">
+            <h2>פירוט מדרגות תעריף מכירה</h2>
+            <div class="table-wrap">
+              <table id="tier-table">
+                <thead>
+                  <tr>
+                    <th>מדרגה</th>
+                    <th>טווח kW</th>
+                    <th>גודל מדרגה</th>
+                    <th>הספק במדרגה</th>
+                    <th>תעריף</th>
+                    <th>תרומה לממוצע</th>
+                    <th>הכנסה שנתית</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p id="tiers-summary" class="tiers-summary"></p>
+            <p id="fin-note" class="fin-note"></p>
+          </div>
+        </div>
+
+        <div id="panel-summary" class="calc-panel" role="tabpanel" hidden>
+          <div class="summary-sheet" id="summary-sheet">
+            <header class="summary-header">
+              <h2>סיכום מנהלים – מערכת אגרי-סולארית</h2>
+              <p id="summary-date"></p>
+            </header>
+            <dl id="summary-rows" class="summary-rows"></dl>
+            <footer class="summary-footer">
+              <p id="summary-assumptions"></p>
+              <p class="summary-disclaimer">החישוב הוא אומדן ואינו הצעת מחיר.</p>
+            </footer>
+          </div>
+          <div class="calc-actions summary-actions">
+            <button type="button" class="btn btn-ghost" id="btn-print-summary">הדפסה / PDF</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <strong>AgriSolarCom</strong>
+      <span>מחשבון תכנון · מודל אגריסולרקום</span>
+    </div>
+  </footer>
+  <script src="calculator.js?v=20260829he"></script>
+</body>
+</html>

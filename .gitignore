@@ -1,0 +1,16 @@
+# Archives / local packs
+*.zip
+Zip/
+ppt-inbox/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+.env.*
+!.env.example

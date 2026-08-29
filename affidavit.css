@@ -1,0 +1,120 @@
+.affidavit-app {
+  width: min(100% - 1.25rem, 900px);
+}
+
+.he-doc {
+  font-family: "David Libre", "Times New Roman", "Noto Serif Hebrew", serif;
+  color: #1a1a1a;
+}
+
+.he-doc-title {
+  margin: 0 0 1rem;
+  padding: 1.25rem 1.4rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.he-doc-title h1 {
+  font-family: inherit;
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.45;
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  margin: 0;
+}
+
+.he-clause {
+  line-height: 1.85;
+}
+
+.he-section-title {
+  font-family: inherit;
+  font-size: 1.15rem;
+  text-align: center;
+  margin: 0 0 1rem;
+  color: #111;
+}
+
+.he-para {
+  margin: 0 0 1rem;
+  font-size: 1.02rem;
+  text-align: justify;
+}
+
+.he-inline {
+  display: inline-block;
+  min-width: 9rem;
+  max-width: 100%;
+  margin: 0 0.2rem 0.25rem;
+  padding: 0.2rem 0.45rem;
+  border: none;
+  border-bottom: 1.5px solid #222;
+  border-radius: 0;
+  background: rgba(31, 170, 92, 0.06);
+  font: inherit;
+  color: #111;
+  vertical-align: baseline;
+}
+
+.he-inline--id {
+  min-width: 7rem;
+}
+
+.he-inline:focus {
+  outline: none;
+  border-bottom-color: var(--leaf);
+  background: rgba(31, 170, 92, 0.12);
+}
+
+.he-hint {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.he-fields-row .he-inline {
+  min-width: 10rem;
+}
+
+.he-sign-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+.he-sign-grid label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.he-sign-grid input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+}
+
+.he-sign-grid .form-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 700px) {
+  .he-sign-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .he-inline {
+    min-width: 6.5rem;
+    width: min(100%, 14rem);
+  }
+}

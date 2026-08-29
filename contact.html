@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenhouse Assessment | AgriSolarCom</title>
+  <meta name="description" content="Request a preliminary AgriSolarCom greenhouse assessment.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <header class="site-header is-light">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/images/clean/logo.jpg" alt="AgriSolarCom logo">
+        <span class="brand-name">AgriSolarCom</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a data-nav="home" class="nav-home" href="index.html">HOME</a></li>
+        <li><a data-nav="technology" href="technology.html">Technology</a></li>
+        <li><a data-nav="benefits" href="benefits.html">Grower Benefits</a></li>
+        <li><a data-nav="projects" href="projects.html">Projects</a></li>
+        <li><a data-nav="turnkey" href="turnkey.html">Turnkey</a></li>
+        <li><a data-nav="about" href="about.html">About</a></li>
+        <li><a data-nav="calculator" class="nav-tool" href="tools/financial-calculator/">Calculator</a></li>
+        <li><a data-nav="contact" class="nav-cta" href="contact.html">Request Assessment</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero" data-page-bg="contact">
+      <div class="container">
+        <p class="kicker">Greenhouse Assessment</p>
+        <h1>Discover the agricultural and energy potential of your greenhouse</h1>
+        <p class="lede">Provide available information about your greenhouse, crops, electricity connection, and objectives. We will review preliminary agricultural, structural, electrical, and commercial potential.</p>
+      </div>
+    </section>
+
+    <section class="section" id="assessment">
+      <div class="container split">
+        <div class="form-shell reveal">
+          <p class="kicker">Request form</p>
+          <h2>Request a Greenhouse Assessment</h2>
+          <p class="assessment-intro">Useful information: location and area, greenhouse type and dimensions, crops, electricity consumption, grid connection, photos, and available plans.</p>
+          <p class="contact-mail">Messages go to <a href="mailto:yehia1002@gmail.com">yehia1002@gmail.com</a></p>
+          <form id="contact-form" action="https://formsubmit.co/ajax/yehia1002@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="AgriSolarCom — Greenhouse assessment request">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="form-grid">
+              <label>Full name<input type="text" name="name" required autocomplete="name"></label>
+              <label>Company / farm<input type="text" name="company" autocomplete="organization"></label>
+              <label>Email<input type="email" name="email" required autocomplete="email"></label>
+              <label>Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel" placeholder="+39…"></label>
+              <label>Location<input type="text" name="location" required placeholder="City, region, country"></label>
+              <label>Greenhouse area<input type="text" name="greenhouse_area" placeholder="m² or hectares"></label>
+              <label class="form-wide">Project details<textarea name="message" required placeholder="Greenhouse type and dimensions, crops, electricity use, grid connection, photos or available plans…"></textarea></label>
+            </div>
+            <p class="form-hint">The review is preliminary and does not constitute a final engineering design, guaranteed performance, or binding commercial offer.</p>
+            <button type="submit" class="btn btn-solid" id="contact-submit">Submit assessment request</button>
+            <p id="form-success" class="success">Thank you. Your greenhouse assessment request has been received.</p>
+            <p id="form-error" class="form-error">Something went wrong. Please email yehia1002@gmail.com directly.</p>
+          </form>
+        </div>
+        <div class="reveal">
+          <div class="media-frame" style="margin-bottom:1.25rem">
+            <img src="assets/images/clean/solutions-greenhouse-interior.jpg" alt="Agrivoltaic greenhouse interior">
+          </div>
+          <ul class="pill-list">
+            <li><strong>Owners &amp; growers</strong> — suitability, potential capacity, indicative investment and payback.</li>
+            <li><strong>EPC &amp; developers</strong> — technology package, design support, and long-term service.</li>
+            <li><strong>FAQ</strong> — <a href="faq.html" style="color:var(--leaf);font-weight:600">common questions answered</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <strong>AgriSolarCom</strong>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="technology.html">Technology</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="projects.html">Projects</a>
+        <a href="turnkey.html">Turnkey</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="mailto:yehia1002@gmail.com">yehia1002@gmail.com</a>
+      <span>&copy; <span data-year></span> Agriculture first. Energy intelligently.</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
